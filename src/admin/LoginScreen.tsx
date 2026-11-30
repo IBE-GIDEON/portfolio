@@ -94,7 +94,6 @@ export function LoginScreen({
 export function NotSetUp() {
   const vars = [
     ["ADMIN_PASSWORD", "your password, 16 characters or more"],
-    ["ADMIN_SESSION_SECRET", "a long random string (32+ characters)"],
     ["GITHUB_TOKEN", "a fine-grained GitHub token with Contents: Read and write on the portfolio repo"],
   ];
   return (

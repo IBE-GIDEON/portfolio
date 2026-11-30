@@ -45,6 +45,16 @@ test("without setup, login answers 503 and the session says not configured", asy
   expect(await s.json()).toEqual({ configured: false, signedIn: false });
 });
 
+test("without a session secret it still works: only the password and GitHub key are needed", async () => {
+  configure();
+  vi.stubEnv("ADMIN_SESSION_SECRET", "");
+  const res = await login(post({ password: PASSWORD }));
+  expect(res.status).toBe(200);
+  const token = (res.headers.get("set-cookie") ?? "").split(";")[0];
+  const s = await session(new Request("http://localhost/api/admin/session", { headers: { cookie: token } }));
+  expect(await s.json()).toEqual({ configured: true, signedIn: true });
+});
+
 test("a short session secret counts as not configured", async () => {
   configure();
   vi.stubEnv("ADMIN_SESSION_SECRET", "too-short");
