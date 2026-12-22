@@ -291,23 +291,6 @@
       }
     },
     {
-      "id": "vizstats-mining",
-      "name": "Asian Mining Giants in Africa",
-      "group": "client",
-      "category": "Data story",
-      "image": "/projects/vizstats-mining.webp",
-      "status": "shipped",
-      "description": "A long-form VizStats investigation into how 29 Chinese state-backed and hybrid enterprises came to dominate Africa's critical-minerals supply chain.",
-      "stack": [
-        "Next.js",
-        "Data visualisation"
-      ],
-      "action": {
-        "label": "View",
-        "href": "https://vizstats-product-page.vercel.app"
-      }
-    },
-    {
       "id": "showtiva",
       "name": "ShowTiva",
       "group": "client",
