@@ -126,25 +126,6 @@
       }
     },
     {
-      "id": "hombox",
-      "name": "HomBox",
-      "group": "products",
-      "category": "E-commerce",
-      "image": "/projects/hombox.webp",
-      "status": "building",
-      "description": "Nigerian home appliance e-commerce platform with a premium UI. Built with Apple-style design principles for the Nigerian market — clean, fast, and optimized for mobile-first commerce.",
-      "stack": [
-        "Next.js",
-        "Paystack",
-        "Supabase",
-        "TypeScript"
-      ],
-      "action": {
-        "label": "View",
-        "href": "https://hom-box.vercel.app/"
-      }
-    },
-    {
       "id": "founder-roast",
       "name": "Founder Roast",
       "group": "products",
@@ -227,22 +208,6 @@
       }
     },
     {
-      "id": "codarc",
-      "name": "Codarc",
-      "group": "products",
-      "category": "Developer tool",
-      "image": "/projects/codarc.webp",
-      "status": "shipped",
-      "description": "A visual map of the codebase you already built: see the code you shipped and change it by pointing at it.",
-      "stack": [
-        "Next.js"
-      ],
-      "action": {
-        "label": "View",
-        "href": "https://codarc-rho.vercel.app"
-      }
-    },
-    {
       "id": "neva",
       "name": "Neva",
       "group": "products",
@@ -256,6 +221,22 @@
       "action": {
         "label": "View",
         "href": "https://neva-ebon.vercel.app"
+      }
+    },
+    {
+      "id": "codarc",
+      "name": "Codarc",
+      "group": "products",
+      "category": "Developer tool",
+      "image": "/projects/codarc.webp",
+      "status": "shipped",
+      "description": "A visual map of the codebase you already built: see the code you shipped and change it by pointing at it.",
+      "stack": [
+        "Next.js"
+      ],
+      "action": {
+        "label": "View",
+        "href": "https://codarc-rho.vercel.app"
       }
     },
     {
@@ -275,6 +256,25 @@
       }
     },
     {
+      "id": "hombox",
+      "name": "HomBox",
+      "group": "products",
+      "category": "E-commerce",
+      "image": "/projects/hombox.webp",
+      "status": "building",
+      "description": "Nigerian home appliance e-commerce platform with a premium UI. Built with Apple-style design principles for the Nigerian market — clean, fast, and optimized for mobile-first commerce.",
+      "stack": [
+        "Next.js",
+        "Paystack",
+        "Supabase",
+        "TypeScript"
+      ],
+      "action": {
+        "label": "View",
+        "href": "https://hom-box.vercel.app/"
+      }
+    },
+    {
       "id": "vizstats",
       "name": "VizStats",
       "group": "client",
@@ -288,6 +288,24 @@
       "action": {
         "label": "View",
         "href": "https://vizstats-orbit-preview-4qelzc3.vercel.app"
+      }
+    },
+    {
+      "id": "boomtown",
+      "name": "BoomTown",
+      "group": "client",
+      "category": "Restaurant website",
+      "image": "/projects/boomtown.webp",
+      "status": "shipped",
+      "description": "Mobile-first site for a Port Harcourt restaurant, lounge and coffee shop, with WhatsApp ordering, table reservations and an installable app.",
+      "stack": [
+        "Next.js",
+        "PWA",
+        "WhatsApp ordering"
+      ],
+      "action": {
+        "label": "View",
+        "href": "https://boomtown-sigma.vercel.app"
       }
     },
     {
@@ -320,24 +338,6 @@
       "action": {
         "label": "View",
         "href": "https://hilton-clinic.vercel.app"
-      }
-    },
-    {
-      "id": "boomtown",
-      "name": "BoomTown",
-      "group": "client",
-      "category": "Restaurant website",
-      "image": "/projects/boomtown.webp",
-      "status": "shipped",
-      "description": "Mobile-first site for a Port Harcourt restaurant, lounge and coffee shop, with WhatsApp ordering, table reservations and an installable app.",
-      "stack": [
-        "Next.js",
-        "PWA",
-        "WhatsApp ordering"
-      ],
-      "action": {
-        "label": "View",
-        "href": "https://boomtown-sigma.vercel.app"
       }
     },
     {
